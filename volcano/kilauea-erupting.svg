@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 120" font-family="'JetBrains Mono','DejaVu Sans Mono',monospace">
+  <!-- Kīlauea status: ERUPTING — wide badge, twin of kilauea-normal.svg -->
+  <defs>
+    <linearGradient id="skyer" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b0d0a"/><stop offset=".7" stop-color="#451410"/>
+      <stop offset="1" stop-color="#1a0806"/>
+    </linearGradient>
+    <linearGradient id="lava" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#ffd23c"/><stop offset=".55" stop-color="#ff6a00"/>
+      <stop offset="1" stop-color="#e02f44" stop-opacity=".2"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy="1" r="1">
+      <stop offset="0" stop-color="#ff9030" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#ff9030" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="440" height="120" rx="10" fill="url(#skyer)" stroke="#6b1f14"/>
+  <!-- glow dome over the crater, breathing -->
+  <ellipse cx="253" cy="68" rx="62" ry="34" fill="url(#glow)">
+    <animate attributeName="opacity" values=".55;1;.55" dur="1.6s" repeatCount="indefinite"/>
+  </ellipse>
+  <!-- shield profile, rim lit -->
+  <path d="M0 115 Q 135 98 225 68 L 282 68 Q 350 96 440 113 L 440 120 L 0 120 Z" fill="#241019"/>
+  <path d="M225 68 L 282 68" stroke="#ff6a00" stroke-width="3" fill="none">
+    <animate attributeName="stroke" values="#ff6a00;#ffd23c;#ff6a00" dur="1.6s" repeatCount="indefinite"/>
+  </path>
+  <!-- fountain -->
+  <path d="M252 66 Q 256 32 260 66 M258 66 Q 264 18 270 66 M246 66 Q 249 42 253 66"
+        stroke="url(#lava)" stroke-width="3.5" fill="none" stroke-linecap="round">
+    <animate attributeName="opacity" values="1;.45;1" dur="1.1s" repeatCount="indefinite"/>
+  </path>
+  <!-- roiling blobs -->
+  <g fill="#ffb02e">
+    <circle cx="258" cy="28" r="2.2"><animate attributeName="cy" values="40;18;40" dur="1.9s" repeatCount="indefinite"/></circle>
+    <circle cx="268" cy="22" r="1.8"><animate attributeName="cy" values="34;12;34" dur="2.3s" repeatCount="indefinite"/></circle>
+  </g>
+  <!-- SO2 haze drifting E -->
+  <path d="M276 56 q 24 -8 48 -3 q 24 4 46 -2" stroke="#c9a89a" stroke-width="6" fill="none"
+        stroke-linecap="round" opacity=".35">
+    <animate attributeName="opacity" values=".2;.45;.2" dur="3s" repeatCount="indefinite"/>
+  </path>
+  <!-- status light + big label, left column -->
+  <circle cx="30" cy="52" r="8" fill="#ff2d3c">
+    <animate attributeName="opacity" values="1;.2;1" dur="1.1s" repeatCount="indefinite"/>
+  </circle>
+  <text x="50" y="62" fill="#ff5a4d" font-size="30" font-weight="bold" letter-spacing="4">ERUPTING</text>
+  <text x="50" y="86" fill="#e8b3a4" font-size="13" letter-spacing="2">KĪLAUEA · HVO alert HIGH</text>
+</svg>
